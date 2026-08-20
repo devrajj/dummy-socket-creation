@@ -14,12 +14,12 @@
   },
   "dependencies": {
     "cors": "^2.8.5",
-    "engine.io": "^6.1.2",
-    "express": "^4.17.2",
+    "engine.io": "^6.6.9",
+    "express": "^4.22.0",
     "http": "0.0.1-security",
     "net": "^1.0.2",
     "path": "^0.12.7",
-    "socket.io": "^4.4.1",
-    "socket.io-client": "^4.4.1"
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3"
   }
 }
